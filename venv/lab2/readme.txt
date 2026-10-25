@@ -1,0 +1,1 @@
+Autor nazwiska osob z grupy 
