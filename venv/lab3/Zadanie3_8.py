@@ -7,4 +7,4 @@ while True:
     serwo.angle = -90
     sleep(1)
     serwo.angle = 90
-    sleep(1)
+    sleep(1) 
