@@ -1,0 +1,22 @@
+// image pyton 2 bikecycle1
+image 1/1 /home/pi/Projects/venv/lab6/bicycle1.jpg: 640x640 1 bicycle, 422.2ms
+Speed: 5.9ms preprocess, 422.2ms inference, 2.0ms postprocess per image at shape (1, 3, 640, 640)
+Obiekt: bicycle, confidence: 0.95
+
+
+// image pyton 2 bikecycle2
+biekt: bicycle, confidence: 0.81
+Obiekt: person, confidence: 0.78
+Obiekt: person, confidence: 0.77
+Obiekt: person, confidence: 0.75
+Obiekt: person, confidence: 0.74
+Obiekt: bicycle, confidence: 0.74
+Obiekt: bicycle, confidence: 0.48
+Obiekt: bicycle, confidence: 0.47
+Obiekt: motorcycle, confidence: 0.46
+
+
+// image pyton 2 motorcycle 
+image 1/1 /home/pi/Projects/venv/lab6/motorcycle.jpg: 512x640 1 motorcycle, 347.2ms
+Speed: 4.1ms preprocess, 347.2ms inference, 1.9ms postprocess per image at shape (1, 3, 512, 640)
+Obiekt: motorcycle, confidence: 0.88
